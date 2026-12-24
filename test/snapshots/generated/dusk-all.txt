@@ -447,7 +447,7 @@ export default [{ ignores: ["dist", "convex/_generated"] }, shadow.configs.dusk]
     "class-variance-authority": "0.7.1",
     "@shadow-js/primitives": "^1.0.0",
     "@shadow-js/convex": "^1.0.0",
-    "convex": "1.49.0",
+    "convex": "1.52.0",
     "@shadow-js/clerk": "^1.0.0",
     "@clerk/backend": "3.27.0"
   },

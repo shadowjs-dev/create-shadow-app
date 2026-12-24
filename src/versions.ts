@@ -63,7 +63,7 @@ export const THIRD_PARTY_VERSIONS: Readonly<Record<string, string>> = Object.fre
   "@tailwindcss/vite": "4.3.5",
   vitest: "5.1.0",
   "happy-dom": "21.0.4",
-  convex: "1.49.0",
+  convex: "1.52.0",
   "@clerk/clerk-js": "6.42.3",
   "@clerk/backend": "3.27.0",
   "@clerk/ui": "1.42.4",

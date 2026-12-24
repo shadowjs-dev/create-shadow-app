@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.1
+
+### Security
+
+- New apps with Convex get `convex` 1.52.0 (was 1.49.0), whose `ws` dependency fixes GHSA-37g9-w4hg-h9qr (memory exhaustion). In an existing app, update `convex` to 1.52.0 or later.
+
 ## 1.4.0
 
 ### Security
