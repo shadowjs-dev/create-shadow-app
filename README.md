@@ -167,7 +167,7 @@ create-shadow-app my-app --yes --json --no-install --no-git
     "dryRun": false,
     "files": [".gitignore", "README.md", "biome.json", "index.html", "package.json", "src/App.tsx", "..."],
     "dependencies": { "@shadow-js/core": "^1.0.0", "@shadow-js/web": "^1.0.0" },
-    "devDependencies": { "@shadow-js/vite": "^1.0.0", "typescript": "7.0.2", "vite": "8.3.3", "@biomejs/biome": "2.5.15" },
+    "devDependencies": { "@shadow-js/vite": "^1.0.0", "typescript": "7.0.2", "vite": "8.3.8", "@biomejs/biome": "2.5.15" },
     "installed": false,
     "git": "disabled",
     "nextSteps": ["cd my-app", "npm install", "npm run dev"]
@@ -399,7 +399,7 @@ The end-to-end test is `npx vitest run test/matrix.e2e.test.ts`; `SHADOW_E2E_ONL
 ## Versions
 
 `VERSIONS` is the single source of the ranges written into projects: ShadowJS packages as `^1.0.0`,
-every third-party tool as an exact pin (vite 8.3.3, typescript 7.0.2, @biomejs/biome 2.6.6,
+every third-party tool as an exact pin (vite 8.3.8, typescript 7.0.2, @biomejs/biome 2.6.6,
 tailwindcss and @tailwindcss/vite 4.3.5, vitest 5.1.0, ...). A test compares each pin with what the
 repository itself declares and has installed, so a pin cannot drift unnoticed.
 

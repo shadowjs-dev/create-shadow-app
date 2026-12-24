@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.4.0
+
+### Security
+
+- New apps get Vite 8.3.8 (was 8.3.3), which fixes the critical advisory GHSA-p4f5-76q4-ffq7. In an existing app, update `vite` to 8.3.7 or later.
+
+### Changed
+
+- New apps with ESLint get ESLint 10.17.0 (was 10.14.0).
+
 ## 1.3.0
 
 ### Changed

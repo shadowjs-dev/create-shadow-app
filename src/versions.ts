@@ -48,11 +48,11 @@ export const FRAMEWORK_PACKAGES: readonly string[] = Object.freeze([
  * `packages/ui` (tailwind, clsx, tailwind-merge, class-variance-authority).
  *
  * @example
- * THIRD_PARTY_VERSIONS.vite; // "8.3.3"
+ * THIRD_PARTY_VERSIONS.vite; // "8.3.8"
  * @since 1.0.0
  */
 export const THIRD_PARTY_VERSIONS: Readonly<Record<string, string>> = Object.freeze({
-  vite: "8.3.3",
+  vite: "8.3.8",
   typescript: "7.0.2",
   // The optional peer of `@shadow-js/testing/dom`: npm does not install optional peers, and the
   // generated example test imports that subpath, so the vitest add-on installs it.
@@ -70,7 +70,7 @@ export const THIRD_PARTY_VERSIONS: Readonly<Record<string, string>> = Object.fre
   // Clerk's UI engine renders with React: @clerk/ui declares react as a peer, so it is listed explicitly.
   react: "19.3.0",
   "react-dom": "19.3.0",
-  eslint: "10.14.0",
+  eslint: "10.17.0",
   "class-variance-authority": "0.7.1",
   clsx: "2.1.1",
   "tailwind-merge": "3.7.0",
@@ -82,7 +82,7 @@ export const THIRD_PARTY_VERSIONS: Readonly<Record<string, string>> = Object.fre
  *
  * @example
  * VERSIONS["@shadow-js/web"]; // "^1.0.0"
- * VERSIONS["vite"]; // "8.3.3"
+ * VERSIONS["vite"]; // "8.3.8"
  * @since 1.0.0
  */
 export const VERSIONS: Readonly<Record<string, string>> = Object.freeze({
